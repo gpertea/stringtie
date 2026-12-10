@@ -3,7 +3,8 @@
 
 if [[ "$1" == "clean" ]]; then
   make clean
-  /bin/rm -f config.h
+  #/bin/rm -f config.h
+  /bin/rm -f config.h htscodecs.mk config_vars.h
   /bin/rm -rf xlibs
   /bin/rm -rf lzma bzip2 libdeflate
   /bin/rm -f *.tar.gz
